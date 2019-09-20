@@ -4,3 +4,7 @@ USGS's NGTOC was able to begin using DevOps tools and methods in 2016.  They had
 
 [Presentation on USGS NGTOC Implementation of Agile Methods](https://docs.google.com/presentation/d/13VotYJQwnpHDGY-rkZG-AKhsXeYV3d5_xbe4JvmfO8M/edit#slide=id.g4e3ddd4458_0_467)
 
+The iterative nature of the work, the development of teams (and teaming activities) between developers and team leads created an environment of continuous improvement and learning.  Branch leadership focused on continuous improvement and ensured "psychological safety" for folks to experiment and fail.  This, along with the National Geospatial Program (NGP) pushing to have more data and products available via the cloud, led one team to start working in the "new" cloud environment (AWS) available through the USGS cloud contract.  This team was the Delivery Team, responsible for the discovery and delivery of geospatial data and products for the organizations, businesses, and others needing access to USGS geospatial data.  The delivery team's successive iterations deploying data and services to the cloud got them increasingly comfortable with the technology.  Their desire to deploy capabilities faster (iterate faster) got them increasingly interested in DevOps processes, ultimately "to do agile faster."  
+
+...Brian to add more later...  
+
