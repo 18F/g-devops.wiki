@@ -6,5 +6,7 @@ Ideally, these experiences would give us a variety of case studies to understand
 
 We can develop separate pages for each experience or case study, and link them below: 
 
+* [USGS NGTOC (Example for Format)](https://github.com/18F/g-devops/wiki/DevOps-at-USGS-NGTOC)
+
 
 
