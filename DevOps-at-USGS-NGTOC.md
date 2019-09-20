@@ -1,0 +1,3 @@
+This page is to demonstrate format for the DevOps wiki...  but there might be something to share here!  :) 
+
+USGS's NGTOC was able to begin using DevOps tools and methods in 2016.  They had initially used agile methods, beginning with them receiving training in Feb 2013. Initial development teams were formed in March of that year, with all teams and team leads formed and hired by fall of 2016.  (Team formation preceeded the creation/hiring of leads, due to slow hiring processes).  Teams were involved in typical agile processes and ceremonies, such as sprint planning/reviews, retros, standups, etc.  On top of this, the Systems Development Branch initiated 
